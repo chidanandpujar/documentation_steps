@@ -68,6 +68,9 @@ cd ~/ansible_modules_redirection_ansible_merger_branch_venv/ansible-junos-stdlib
 
 python3 -m pytest
 
+or
+
+:~/ansible_tmob_v209/ansible-junos-stdlib# python -m pytest ansible_collections/juniper/device/tests/unit/
 
 ====================================================================================================================
 junipernetworks.junos validation steps
