@@ -306,6 +306,9 @@ junos_test ansible_host=<your ip>
 5) junos_user works with --diff
 ansible-test network-integration --python 3.12 junos_user --diff
 
+6) junos_net_put
+set system services ssh sftp-server
+
 
 
 
